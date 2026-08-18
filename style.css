@@ -20,7 +20,29 @@
        text-align: center;
        paddibng:  40px 20x
      }
-    
+    in {
+ max-width: 700px;
+ margin: 0 auto;
+ padding: 20px;
+}
+section {
+ background-color: #ffffff;
+ border-radius: 10px;
+ padding: 20px;
+ margin-bottom: 20px;
+ box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+section h2 { color: var(--warna-utama); margin-top: 0; }
+button {
+ background-color: var(--warna-utama);
+ color: #ffffff;
+ border: none;
+ padding: 10px 20px;
+ border-radius: 6px;
+ cursor: pointer;
+}
+footer { text-align: center; padding: 15px; font-size: 13px; color:
+   #666666
                       
                   
 

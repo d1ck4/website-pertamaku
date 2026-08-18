@@ -1,0 +1,39 @@
+:root (
+--warna utama:#1f4e79;
+--warna-latar:#f2f2f2
+--warna-teks:#222222
+--font utama: Calibri,Arial,sana-serif;
+}
+* { box-sizing: border-box;]
+   body { 
+     margin:0;
+     font family: var(--font-utama)
+     background-color: var(--warna-latar);
+     color:var(--warna-teks);
+     line-height;1.6;
+
+     }
+
+     header {
+       background-color: var(--warna-latar);
+       color:#ffffff;
+       text-align: center;
+       paddibng:  40px 20x
+     }
+    
+                      
+                  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
